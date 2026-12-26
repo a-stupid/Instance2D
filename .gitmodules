@@ -1,0 +1,3 @@
+[submodule "external/JustScript"]
+	path = external/JustScript
+	url = https://github.com/a-stupid/JustScript.git

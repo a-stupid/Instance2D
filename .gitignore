@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+.cache/
+*.o
+*.a
+*.spv
+imgui.ini
+.DS_Store
